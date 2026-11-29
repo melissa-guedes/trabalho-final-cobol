@@ -1,0 +1,10 @@
+000001Teclado Mecanico              Perifericos    0002499000035
+000002Mouse Sem Fio                 Perifericos    0000899000120
+000003Monitor 24 Polegadas          Monitores      0008990000018
+000004Cabo HDMI 2m                  Cabos          0000299000200
+000005Notebook 15 Pol               Computadores   0034990000007
+000003Monitor 24 Duplicado          Monitores      0008990000018
+000006Webcam Full HD                Perifericos    0001799000042
+000007Headset Gamer                 Audio          0002195000060
+00008Produto Invalido        Teste          0000100000010
+000009Cadeira Gamer                                Moveis
